@@ -1,7 +1,7 @@
 {
   "name": "Local Media Player",
   "short_name": "MediaPlayer",
-  "description": "Play videos and music from your device - 100% offline",
+  "description": "Auto-scan and play videos & music from your device - 100% offline",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#1a1a2e",

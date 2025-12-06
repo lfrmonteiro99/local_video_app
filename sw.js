@@ -1,8 +1,9 @@
-const CACHE_NAME = 'local-media-player-v1';
+const CACHE_NAME = 'local-media-player-v2';
 const urlsToCache = [
   '/',
   '/index.html',
   '/app.js',
+  '/styles.css',
   '/manifest.json'
 ];
 
